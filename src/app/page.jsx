@@ -1,10 +1,15 @@
 "use client";
-import { useState } from "react";
+import ProductCard from "@/components/ProductCard/ProductCard";
+import styles from "./page.module.css";
 
 export default function Home() {
   return (
-    <div>
-      
+    <div className={styles.products}>
+     
+        <ProductCard
+        
+        />
+    
     </div>
   );
 }

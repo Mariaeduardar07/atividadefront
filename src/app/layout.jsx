@@ -1,7 +1,7 @@
 import localFont from "next/font/local";
 import "./globals.css";
 import Header from "@/components/Header/Header";
-import { products } from "@/data/Product";
+import { products } from "../../public/data/Product";
 
 // Configurar fonte local baixada
 const cormorantGaramond = localFont({
@@ -25,10 +25,7 @@ export default function RootLayout({ children }) {
     return (
         <html lang="pt-BR" className={cormorantGaramond.variable}>
             <body className={cormorantGaramond.className}>
-              <Header 
-              title="🛒 Loja de Eletrônicos"
-              subtitle="Os melhores produtos com os melhores preços!"
-              totalProducts={productsCount}/>
+                <Header totalProdutos={products.length} />
                 <main>{children}</main>
             </body>
         </html>
